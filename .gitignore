@@ -20,3 +20,4 @@ build/
 .env.benchmarks/
 benchmark-results.json
 site/
+.env
